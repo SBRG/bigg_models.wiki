@@ -1,0 +1,23 @@
+api/models
+
+["iAF1260", "iJO1366"]
+
+api/models/iJO1366?detail=low
+
+{"model": iJO1366,
+ "gene_count": 1366,
+ "reaction_count": {{reaction_count}},
+ "metabolite_count": {{metabolite_count}},
+ "metabolite_count": yyyy}
+
+api/models/iJO1366?detail=full
+
+{"model": iJO1366,
+ "gene_count": 1366,
+ "reaction_count": {{reaction_count}},
+ "metabolite_count": {{metabolite_count}},
+ "reactions": {{all reactions}},
+ "metabolites": {{all metabolites}},
+ "genes": {{all genes}},
+}
+
