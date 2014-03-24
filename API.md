@@ -30,6 +30,13 @@
 
 ```['PGI', 'FBA', ...]```
 
+- api/models/iJO1366/reactions/FBA
+
+```
+{'id': FBA,
+'name': 'fructose-bisphosphate aldolase',
+'reaction_string': '1.0 fdp_c -> 1.0 dhap_c + 1.0 g3p_c' // model.reactions.FBA.build_reaction_string()
+```
 - api/models/iJO1366/genes
 
 ```['b001', 'b002', ...]```
