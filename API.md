@@ -14,6 +14,7 @@ api/models/iJO1366?detail=low
 
 api/models/iJO1366?detail=full
 
+```
 {"model": iJO1366,
  "gene_count": 1366,
  "reaction_count": {{reaction_count}},
@@ -22,4 +23,5 @@ api/models/iJO1366?detail=full
  "metabolites": {{all metabolites}},
  "genes": {{all genes}},
 }
+```
 
