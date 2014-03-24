@@ -69,7 +69,7 @@
 - api/search?q=fructose
 
 ```
-[{'type': 'reaction', 'id': 'FBA', 'name': 'fructose-bisphosphate aldolase'},
- {'type': 'metabolite', 'id': 'fru_c', 'name': 'D-Fructose'},
+[{'type': 'reaction', 'id': 'FBA', 'name': 'fructose-bisphosphate aldolase', 'url': 'api/models/iJO1366/reactions/FBA'},
+ {'type': 'metabolite', 'id': 'fru_c', 'name': 'D-Fructose', 'url': 'api/models/iJO1366/metabolites/fru_c'},
  ...
 ]
