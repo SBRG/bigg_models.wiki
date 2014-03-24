@@ -50,3 +50,17 @@
  'reactions': ['ASPK', 'HSDy'] // model.genes.get_by_id('b1779').get_reaction()
 }
 ```
+
+- api/models/iJO1366/metabolites
+
+```['dhap_c', ...] // [x.id for x in model.metabolites]```
+
+- api/models/iJO1366/mteabolites/dhap_c
+
+```
+{'id': 'dhap_c',
+ 'compartment', // model.metabolites.get_by_id('dhap_c').compartment ---> BROKEN; ZAK will fix this in Theseus
+ 'formula', // model.metabolites.get_by_id('dhap_c').formula
+ 'reactions': ['G3PD2', 'FBA', ...] // model.metabolites.get_by_id('dhap_c').get_reaction()
+}
+```
