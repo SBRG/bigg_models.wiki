@@ -28,7 +28,7 @@
 
 - api/models/iJO1366/reactions
 
-```['PGI', 'FBA', ...]```
+```['PGI', 'FBA', ...] // [x.id for x in model.reactions]```
 
 - api/models/iJO1366/reactions/FBA
 
@@ -41,7 +41,7 @@
 
 - api/models/iJO1366/genes
 
-```['b001', 'b002', ...]```
+```['b001', 'b002', ...] // [x.id for x in model.genes]```
 
 - api/models/iJO1366/genes/b1779
 
