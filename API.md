@@ -4,11 +4,13 @@ api/models
 
 api/models/iJO1366?detail=low
 
+```
 {"model": iJO1366,
  "gene_count": 1366,
  "reaction_count": {{reaction_count}},
  "metabolite_count": {{metabolite_count}},
  "metabolite_count": yyyy}
+```
 
 api/models/iJO1366?detail=full
 
