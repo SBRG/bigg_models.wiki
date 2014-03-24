@@ -29,3 +29,8 @@
 - api/models/iJO1366/reactions
 
 ```['PGI', 'FBA', ...]```
+
+- api/models/iJO1366/genes
+
+```['b001', 'b002', ...]```
+
