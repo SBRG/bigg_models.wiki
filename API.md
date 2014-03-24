@@ -59,6 +59,7 @@
 
 ```
 {'id': 'dhap_c',
+ 'name': 'Dihydroxyacetone phosphate', // model.metabolites.get_by_id('dhap_c').name
  'compartment', // model.metabolites.get_by_id('dhap_c').compartment ---> BROKEN; ZAK will fix this in Theseus
  'formula', // model.metabolites.get_by_id('dhap_c').formula
  'reactions': ['G3PD2', 'FBA', ...] // model.metabolites.get_by_id('dhap_c').get_reaction()
