@@ -1,6 +1,6 @@
 api/models
 
-["iAF1260", "iJO1366"]
+```["iAF1260", "iJO1366"]```
 
 api/models/iJO1366?detail=low
 
