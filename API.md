@@ -1,9 +1,9 @@
-api/models
+- api/models
 
 ```["iAF1260", "iJO1366"]```
 
-api/models/iJO1366
-api/models/iJO1366?detail=low
+- api/models/iJO1366
+- api/models/iJO1366?detail=low
 
 ```
 {"model": iJO1366,
@@ -13,7 +13,7 @@ api/models/iJO1366?detail=low
  "gene_count": {{gene_count}}}
 ```
 
-api/models/iJO1366?detail=full
+- api/models/iJO1366?detail=full
 
 ```
 {"model": iJO1366,
