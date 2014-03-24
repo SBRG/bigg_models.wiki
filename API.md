@@ -26,3 +26,6 @@
 }
 ```
 
+- api/models/iJO1366/reactions
+
+```['PGI', 'FBA', ...]```
