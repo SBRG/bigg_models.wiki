@@ -2,6 +2,7 @@ api/models
 
 ```["iAF1260", "iJO1366"]```
 
+api/models/iJO1366
 api/models/iJO1366?detail=low
 
 ```
@@ -9,7 +10,7 @@ api/models/iJO1366?detail=low
  "gene_count": 1366,
  "reaction_count": {{reaction_count}},
  "metabolite_count": {{metabolite_count}},
- "metabolite_count": yyyy}
+ "gene_count": {{gene_count}}}
 ```
 
 api/models/iJO1366?detail=full
