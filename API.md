@@ -65,3 +65,11 @@
  'reactions': ['G3PD2', 'FBA', ...] // model.metabolites.get_by_id('dhap_c').get_reaction()
 }
 ```
+
+- api/search?q=fructose
+
+```
+[{'type': 'reaction', 'id': 'FBA', 'name': 'fructose-bisphosphate aldolase'},
+ {'type': 'metabolite', 'id': 'fru_c', 'name': 'D-Fructose'},
+ ...
+]
