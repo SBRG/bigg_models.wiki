@@ -35,8 +35,10 @@
 ```
 {'id': FBA,
 'name': 'fructose-bisphosphate aldolase',
-'reaction_string': '1.0 fdp_c -> 1.0 dhap_c + 1.0 g3p_c' // model.reactions.FBA.build_reaction_string()
+'metabolite': {'dhap_c': 1.0, 'fdp_c': -1.0, 'g3p_c': 1.0} // model.reactions.FBA._metabolites()
+}
 ```
+
 - api/models/iJO1366/genes
 
 ```['b001', 'b002', ...]```
