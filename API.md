@@ -43,3 +43,10 @@
 
 ```['b001', 'b002', ...]```
 
+- api/models/iJO1366/genes/b1779
+
+```
+{'id': 'b1779',
+ 'reactions': ['ASPK', 'HSDy'] // model.genes.get_by_id('b1779').get_reaction()
+}
+```
