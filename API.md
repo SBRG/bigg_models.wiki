@@ -36,7 +36,8 @@
 {'id': FBA,
 'name': 'fructose-bisphosphate aldolase',
 'metabolites': {'dhap_c': 1.0, 'fdp_c': -1.0, 'g3p_c': 1.0}, // model.reactions.get_by_id('FBA')._metabolites
-'reversible': True
+'reversibility': True,
+'gene_reaction_rule': "(b0001 and b0002) or (b0003 and b0004)" // model.reactions.get_by_id('FBA').gene_reaction_rule
 }
 ```
 
