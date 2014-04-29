@@ -1,6 +1,6 @@
 Components of a BIGG id:
 
-<<prefix>> _ <<abbreviation>> _ <<compartment code>>
+```<<prefix>> _ <<abbreviation>> _ <<compartment code>>```
 
 Prefixes:
 
