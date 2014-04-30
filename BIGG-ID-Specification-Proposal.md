@@ -11,9 +11,10 @@ Prefixes:
 
 Abbreviations:
 
-- Only contain upper ~~and lowercase~~ letters, numbers, and underscores
+- Only contain upper and lowercase letters, numbers, and underscores
 - ```[a-zA-Z0-9_]+```
 - Replace a dash with two underscores. For example, ```ala-L``` should be written as ```ala__L```
+- Reactions should be all uppercase. Metabolites should be primarily lowercase, but uppercase letters are allowed (```ala__L``` is preferred to ```ALA__L```).
 
 Compartment codes:
 
