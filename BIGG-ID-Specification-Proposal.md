@@ -13,7 +13,7 @@ Abbreviations:
 
 - Only contain upper ~~and lowercase~~ letters, numbers, and underscores
 - ```[a-zA-Z0-9_]+```
-- Replace a dash with two underscores. For example, ```ala-L``` should be written is ```ala__L```
+- Replace a dash with two underscores. For example, ```ala-L``` should be written as ```ala__L```
 
 Compartment codes:
 
