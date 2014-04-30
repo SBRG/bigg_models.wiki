@@ -7,7 +7,8 @@ Prefixes:
 - **r**: reaction
 - **m**: metabolite
 - ```[rm]```
-- NOTE: Do we want to have the id entity use r and m, and just remove them when constructing the model, or have them just as ```<<abbreviation>> _ <<compartment code>>``` and add the prefix when they are put into SBML models? Also SBML id's use capital letters (```[RM]```)
+- NOTE: Do we want to have the id entity use r and m, and just remove them when constructing the model, or have them just as ```<<abbreviation>> _ <<compartment code>>``` and add the prefix when they are put into SBML models? Also SBML id's use capital letters (```[RM]```).
+
 Abbreviations:
 
 - Only contain upper and lowercase letters, numbers, and underscores
