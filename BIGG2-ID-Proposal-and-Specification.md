@@ -3,7 +3,7 @@
 - Human readable
 - Short and memorable
 
-### Components of a BIGG2 id:
+### Components of a BIGG2 ID:
 
 If there is no defined compartment:
 
