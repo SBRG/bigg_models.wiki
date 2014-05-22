@@ -2,11 +2,15 @@
 
 If there is no defined compartment:
 
-```[prefix]_[abbreviation]```
+```
+[prefix]_[abbreviation]
+```
 
 If there is a defined compartment:
 
-```[prefix]_[abbreviation]_[compartment code]```
+```
+[prefix]_[abbreviation]_[compartment code]
+```
 
 ### Prefixes:
 
