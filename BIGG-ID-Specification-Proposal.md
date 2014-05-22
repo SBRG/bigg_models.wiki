@@ -1,3 +1,8 @@
+### Why use BIGG2 IDs
+
+- Human readable
+- Short and memorable
+
 ### Components of a BIGG2 id:
 
 If there is no defined compartment:
