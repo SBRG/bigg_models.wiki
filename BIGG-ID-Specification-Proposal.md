@@ -1,6 +1,12 @@
-### Components of a BIGG id:
+### Components of a BIGG2 id:
 
-```<<prefix>> _ <<abbreviation>> _ <<compartment code>>```
+If there is no defined compartment:
+
+```[prefix]_[abbreviation]```
+
+If there is a defined compartment:
+
+```[prefix]_[abbreviation]_[compartment code]```
 
 ### Prefixes:
 
@@ -16,11 +22,19 @@
 - Replace a dash with two underscores. For example, ```ala-L``` should be written as ```ala__L```
 - Reactions should be all uppercase. Metabolites should be primarily lowercase, but uppercase letters are allowed (```ala__L``` is preferred to ```ALA__L```).
 
-### Compartment codes:
+### Compartment codes
 
 - one or two characters in length, and contain only lowercase letters and numbers
 - ```[a-z0-9_]{1,2}```
 
-### Valid characters:
+### Uniqueness
 
-The following characters are valid in a BIGG ID: lowercase letters `[a-z]`, uppercase letters `[A-Z]`, digits `[0-9]`, and underscore `_`.
+- Metabolite abbreviations are specific to the metabolite [SMILES](http://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system) string.Thus, metabolites in different models but with the same SMILES string will always have the same BIGG2 abbreviation.
+
+- Reaction abbreviations are specific to the reaction stoichiometry. Thus, reactions in different models but with the same stoichiometry will always have the same BIGG2 abbreviation.
+
+- Similar reactions should have similar IDs. For example, glutamate dehydrogenase using NADPH vs. glutamate dehydrogenase using NADH only differs by one letter: GLUDy vs. GLUDx.
+
+### Old and new IDs
+
+Models that already have BIGG IDs can be re-annotated with BIGG2 IDs. This way, old reactions with BIGG IDs that do not match the new BIGG2 specification can maintain backward compatibility with old BIGG IDs.
