@@ -31,6 +31,10 @@ If there is a defined compartment:
 - Replace a dash with two underscores. For example, `ala-L` should be written as `ala__L`
 - Reactions should be all uppercase. Metabolites should be primarily lowercase, but uppercase letters are allowed (`ala__L` is preferred to `ALA__L`).
 
+### Length
+
+Abbreviation length should be between 3 and 10 characters. [Should we enforce this?]
+
 ### Compartment codes
 
 - one or two characters in length, and contain only lowercase letters and numbers
