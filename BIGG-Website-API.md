@@ -68,7 +68,7 @@
 }
 ```
 
-- api/search?q=fructose
+- api/search?query=fructose
 
 ```
 [{'type': 'reaction', 'id': 'FBA', 'name': 'fructose-bisphosphate aldolase', 'url': 'api/models/iJO1366/reactions/FBA'},
