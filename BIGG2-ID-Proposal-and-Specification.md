@@ -27,7 +27,7 @@ If there is a defined compartment:
 ### Abbreviations:
 
 - Only contain upper and lowercase letters, numbers, and underscores
-- `/[a-zA-Z0-9_]+/`, only ASCII
+- `/[a-zA-Z][a-zA-Z0-9_]+/`, only ASCII and don't start with numbers
 - Replace a dash with two underscores. For example, `ala-L` should be written as `ala__L`
 - Reactions should be all uppercase. Metabolites should be primarily lowercase, but uppercase letters are allowed (`ala__L` is preferred to `ALA__L`).
 
