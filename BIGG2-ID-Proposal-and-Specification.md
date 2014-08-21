@@ -5,13 +5,13 @@
 
 ### Components of a BIGG2 ID:
 
-If there is no defined compartment:
+If there is no defined compartment (universal metabolites and reactions):
 
 ```
 [prefix]_[abbreviation]
 ```
 
-If there is a defined compartment:
+If there is a defined compartment (compartmentalized metabolites, exchange reactions):
 
 ```
 [prefix]_[abbreviation]_[compartment code]
