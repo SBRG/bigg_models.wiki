@@ -25,10 +25,10 @@ If there is a defined tissue, this can also be appended after an underscore. Tis
 
 ### Prefixes:
 
-- **r**: reaction
-- **m**: metabolite
-- `/[rm]/`
-- NOTE: Do we want to have the id entity use r and m, and just remove them when constructing the model, or have them just as `[abbreviation]_[compartment code]` and add the prefix when they are put into SBML models? Also SBML id's use capital letters (`/[RM]/`).
+- **R**: reaction
+- **M**: metabolite
+- `/[RM]/`
+- NOTE: Do we want to have the id entity use R and M, and just remove them when constructing the model, or have them just as `[abbreviation]_[compartment code]` and add the prefix when they are put into SBML models? Also SBML id's use capital letters (`/[RM]/`).
 
 ### Abbreviations:
 
@@ -50,6 +50,7 @@ Abbreviation length should be between 3 and 10 characters. [Should we enforce th
 
 - one or two characters in length, and contain only uppercase letters and numbers, and must begin with an uppercase letter.
 - `/[A-Z][A-Z0-9]?/`
+
 ### Uniqueness
 
 - Metabolite abbreviations are specific to the metabolite [SMILES](http://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system) string.Thus, metabolites in different models but with the same SMILES string will always have the same BIGG2 abbreviation.
