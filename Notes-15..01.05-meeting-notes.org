@@ -13,9 +13,10 @@
     + also look for linear combinations of reactions in the database
     + has the metabolite scale numbers
   - Be sure to record the previous metabolite and reaction IDs somewhere
-    (old_id_synonyms column)
+    (old_id_synonyms tables)
     + Make it possible to convert analysis with old BIGG IDs to the new BIGG2 IDs
     + Does not need to be visible on the website, but we could provide and API for converting IDs
+    + for reactions, models, and genes
   - for genes
     + flag all the genes that are not in the genome annotation
       * Count them up
