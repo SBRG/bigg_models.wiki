@@ -55,11 +55,11 @@ Abbreviation length should be between 3 and 10 characters. [Should we enforce th
 
 The only reactions that are not required to be mass balanced are _boundary reactions_. These reactions must be in one of these categories:
 
-1. Exchange reactions. These have a single metabolite, and their BIGG ID must begin with 'EX_'.
+1. Exchange reactions. These have a single metabolite, and their BIGG2 IDs must begin with 'EX_'.
 
-1. Demand reactions. These have a single metabolite, and their BIGG ID must begin with 'DM_'.
+1. Demand reactions. These have a single metabolite, and their BIGG2 IDs must begin with 'DM_'.
 
-1. Biomass reactions. These have many metabolites, but all stoichiometric coefficients are negative, and their BIGG ID must begin with 'biomass_'.
+1. Biomass reactions. These have many metabolites, but all stoichiometric coefficients are negative, and their BIGG2 IDs must begin with 'biomass_'.
 
 ### Uniqueness
 
