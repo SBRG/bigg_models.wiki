@@ -11,7 +11,7 @@
     + waiting for a followup from Jon
   - Try to match reactions based on both metabolites and IDs, then flag the differences
     + also look for linear combinations of reactions in the database
-    + has the metabolite scale numbers
+    + hash the metabolites and coefficients
   - Be sure to record the previous metabolite and reaction IDs somewhere
     (old_id_synonyms tables)
     + Make it possible to convert analysis with old BIGG IDs to the new BIGG2 IDs
