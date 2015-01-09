@@ -63,7 +63,7 @@ The only reactions that are not required to be mass balanced are _boundary react
 
 ### Uniqueness
 
-- Metabolite abbreviations are specific to the metabolite [SMILES](http://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system) string.Thus, metabolites in different models but with the same SMILES string will always have the same BIGG2 abbreviation.
+- Metabolite abbreviations are specific to the metabolite [SMILES](http://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system) string. Thus, metabolites in different models but with the same SMILES string will always have the same BIGG2 abbreviation. [NOTE: This is not quite true. We need to follow up and clarify what it means to be a unique metabolite.]
 
 - Reaction abbreviations are specific to the reaction stoichiometry. Thus, reactions in different models but with the same stoichiometry will always have the same BIGG2 abbreviation.
 
