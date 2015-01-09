@@ -30,4 +30,5 @@
   - use postgres database dump/load for persisting the database state
   - in the BIGG website, remove all placeholders and fill in missing pages
     + ask Zak where appropriate
+    + on subpages (i.e. not the homepage) replace the SBRG title and logo with the BIGG title
   - https://www.dropbox.com/s/rnf5pohw2rgcrgn/15..01.05%20BiGG%202%20whiteboard%20mtg.pdf?dl=0
