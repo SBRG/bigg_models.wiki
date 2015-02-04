@@ -75,7 +75,7 @@ Models that already have BIGG IDs can be re-annotated with BIGG2 IDs. This way, 
 
 ### Compartment list (To be extended)
 
-* Periplasm	p
-* Extra-organism	e
-* Cytosol	c
-* No_Compartment	n
+* Periplasm (p)
+* Extra-organism (e)
+* Cytosol (c)
+* No_Compartment (n)
