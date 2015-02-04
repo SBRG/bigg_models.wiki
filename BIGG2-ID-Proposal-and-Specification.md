@@ -72,3 +72,10 @@ The only reactions that are not required to be mass balanced are _boundary react
 ### Old and new IDs
 
 Models that already have BIGG IDs can be re-annotated with BIGG2 IDs. This way, old reactions with BIGG IDs that do not match the new BIGG2 specification can maintain backward compatibility with old BIGG IDs.
+
+# Compartment list (To be extended)
+
+Periplasm	p
+Extra-organism	e
+Cytosol	c
+No_Compartment	n
