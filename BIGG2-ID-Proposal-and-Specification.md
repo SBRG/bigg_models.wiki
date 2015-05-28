@@ -51,6 +51,17 @@ Abbreviation length should be between 3 and 10 characters. [Should we enforce th
 - one or two characters in length, and contain only uppercase letters and numbers, and must begin with an uppercase letter.
 - `/[A-Z][A-Z0-9]?/`
 
+### Regular expression
+
+The following expression should work for reactions and metabolites:
+
+`/^([RM])_([a-zA-Z][a-zA-Z0-9_]+)(?:_([a-z][a-z0-9]?))?(?:_([A-Z][A-Z0-9]?))?$/`
+
+- group 1: prefix
+- group 2: abbreviation
+- group 3: compartment code or null
+- group 4: tissue code or null
+
 ### Boundary reactions (pseudoreactions)
 
 The only reactions that are not required to be mass balanced are _boundary reactions_. These reactions must be in one of these categories:
