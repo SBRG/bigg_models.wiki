@@ -59,7 +59,7 @@ The only reactions that are not required to be mass balanced are _boundary react
 
 1. Demand reactions. These have a single metabolite, and their BIGG2 IDs must begin with `DM_`.
 
-1. Biomass reactions. These have many metabolites, but all stoichiometric coefficients are negative, and their BIGG2 IDs must begin with `/.*biomass.*/i`.
+1. Biomass reactions. These have many metabolites, but all stoichiometric coefficients are negative, and their BIGG2 IDs must match `/.*biomass.*/i`.
 
 1. `ATPM` is a special reaction representing the fixed non-growth associated ATP maintentance.
 
