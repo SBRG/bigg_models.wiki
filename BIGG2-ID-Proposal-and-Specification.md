@@ -1,3 +1,5 @@
+_**This document has not been finalized.**_
+
 ### Why use BIGG2 IDs
 
 - Human readable
