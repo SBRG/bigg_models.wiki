@@ -1,9 +1,10 @@
 # _**This document has not been finalized.**_
 
-### Why use BIGG2 IDs
+### Why use BiGG2 IDs?
 
-- Human readable
-- Short and memorable
+- They are human readable
+- They are short and memorable
+- They are well-defined and compatible with other specifications (e.g. SBML)
 
 ### Components of a BIGG2 ID:
 
@@ -35,7 +36,7 @@ If there is a defined tissue, this can also be appended after an underscore. Tis
 ### Abbreviations:
 
 - Only contain upper and lowercase letters, numbers, and underscores
-- `/[a-zA-Z0-9][a-zA-Z0-9_]+[a-zA-Z0-9]/`, only ASCII and don't start or end with underscore
+- `/[a-zA-Z0-9][a-zA-Z0-9_]+[a-zA-Z0-9]/`, only ASCII and do not start or end with underscore(s)
 - When converting old BIGG IDs to BIGG2 IDs, replace a dash with two underscores. For example, `ala-L` becomes `ala__L`. 
 - Reactions should be all uppercase. Metabolites should be primarily lowercase, but uppercase letters are allowed (`ala__L` is preferred to `ALA__L`).
 
