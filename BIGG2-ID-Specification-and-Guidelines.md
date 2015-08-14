@@ -52,6 +52,7 @@ Abbreviation length should be between 3 and 60 characters. Short abbreviations a
 
 - One or two characters in length, and contain only lowercase letters and numbers, and must begin with a lowercase letter.
 - `/[a-z][a-z0-9]?/`
+- A list of compartments can be found at http://bigg.ucsd.edu/compartments
 
 ### Tissue-type codes
 
@@ -92,7 +93,3 @@ The only reactions that are not required to be mass balanced are _boundary react
 ### Old and new IDs
 
 Models that already have BIGG IDs can be re-annotated with BIGG2 IDs. This way, old reactions with BIGG IDs that do not match the new BIGG 2 specification can maintain backward compatibility with old BIGG IDs.
-
-### Compartment list
-
-http://bigg.ucsd.edu/compartments
