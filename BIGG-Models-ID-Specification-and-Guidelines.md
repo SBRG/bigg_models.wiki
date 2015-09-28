@@ -78,7 +78,7 @@ The only reactions that are not required to be mass balanced are _boundary react
 
 1. Demand and sink reactions. These have a single metabolite, and their BIGG IDs must begin with `DM_` or `SK_` followed by the abbreviation of the metabolite that is consumed or produced. E.g. `DM_ala__L_c` or `SK_mal_c`.
 
-1. Biomass reactions. These have many metabolites, but all stoichiometric coefficients are negative, and their BIGG IDs must match `/biomass_.*/`.
+1. Biomass reactions. These have many metabolites, but all stoichiometric coefficients are negative, and their BIGG IDs must match `/BIOMASS(_.+)?/`.
 
 1. `ATPM` is a special reaction representing the fixed non-growth associated ATP maintenance.
 
