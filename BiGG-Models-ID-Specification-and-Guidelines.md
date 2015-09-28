@@ -5,7 +5,7 @@
 - They are well-defined and compatible with other specifications (e.g. SBML)
 - They are available at http://bigg.ucsd.edu
 
-### Components of a BIGG ID:
+### Components of a BiGG ID:
 
 For a reaction, universal metabolite, or gene, a BiGG ID has two parts, a prefix and an abbreviation. The prefix exists for compatibility with standards like SBML that disallow a number at the beginning of an identifier. Many tools (BiGG, COBRApy, Escher) only show the abbreviation, and the prefix is added for exporting to the standards where it is necessary.
 
@@ -41,7 +41,7 @@ M_g3p_c_T1
 
 - Only contain upper and lowercase letters, numbers, and underscores
 - `/[a-zA-Z0-9][a-zA-Z0-9_]+[a-zA-Z0-9]/`, only ASCII and do not start or end with underscore(s)
-- When converting to BIGG IDs, replace a dash with two underscores. For example, `ala-L` becomes `ala__L`. 
+- When converting to BiGG IDs, replace a dash with two underscores. For example, `ala-L` becomes `ala__L`. 
 - Reactions should be all uppercase. Metabolites should be primarily lowercase, but uppercase letters are allowed (`ala__L` is preferred to `ALA__L`).
 
 ### Length
@@ -74,11 +74,11 @@ The following expression should work for reactions, metabolites, and genes:
 
 The only reactions that are not required to be mass balanced are _boundary reactions_. These reactions must be in one of these categories:
 
-1. Exchange reactions. These have a single metabolite, and their BIGG IDs must begin with `EX_` followed by the abbreviation of the metabolite that is exchanged. E.g. `EX_glc__D_e`.
+1. Exchange reactions. These have a single metabolite, and their BiGG IDs must begin with `EX_` followed by the abbreviation of the metabolite that is exchanged. E.g. `EX_glc__D_e`.
 
-1. Demand and sink reactions. These have a single metabolite, and their BIGG IDs must begin with `DM_` or `SK_` followed by the abbreviation of the metabolite that is consumed or produced. E.g. `DM_ala__L_c` or `SK_mal_c`.
+1. Demand and sink reactions. These have a single metabolite, and their BiGG IDs must begin with `DM_` or `SK_` followed by the abbreviation of the metabolite that is consumed or produced. E.g. `DM_ala__L_c` or `SK_mal_c`.
 
-1. Biomass reactions. These have many metabolites, but all stoichiometric coefficients are negative, and their BIGG IDs must match `/BIOMASS(_.+)?/`.
+1. Biomass reactions. These have many metabolites, but all stoichiometric coefficients are negative, and their BiGG IDs must match `/BIOMASS(_.+)?/`.
 
 1. `ATPM` is a special reaction representing the fixed non-growth associated ATP maintenance.
 
