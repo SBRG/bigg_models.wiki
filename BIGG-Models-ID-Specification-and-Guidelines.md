@@ -1,13 +1,13 @@
-### Why use BiGG2 IDs?
+### Why use BiGG IDs?
 
 - They are human readable
 - They are short and memorable
 - They are well-defined and compatible with other specifications (e.g. SBML)
 - They are available at http://bigg.ucsd.edu
 
-### Components of a BIGG 2 ID:
+### Components of a BIGG ID:
 
-For a reaction, universal metabolite, or gene, a BiGG ID has two parts, a prefix and an abbreviation. The prefix exists for compatibility with standards like SBML that disallow a number at the beginning of an identifier. Many tools (BiGG 2, COBRApy, Escher) only show the abbreviation, and the prefix is added for exporting to the standards where it is necessary.
+For a reaction, universal metabolite, or gene, a BiGG ID has two parts, a prefix and an abbreviation. The prefix exists for compatibility with standards like SBML that disallow a number at the beginning of an identifier. Many tools (BiGG, COBRApy, Escher) only show the abbreviation, and the prefix is added for exporting to the standards where it is necessary.
 
 ```
 [prefix]_[abbreviation]
@@ -74,9 +74,9 @@ The following expression should work for reactions, metabolites, and genes:
 
 The only reactions that are not required to be mass balanced are _boundary reactions_. These reactions must be in one of these categories:
 
-1. Exchange reactions. These have a single metabolite, and their BIGG2 IDs must begin with `EX_` followed by the abbreviation of the metabolite that is exchanged. E.g. `EX_glc__D_e`.
+1. Exchange reactions. These have a single metabolite, and their BIGG IDs must begin with `EX_` followed by the abbreviation of the metabolite that is exchanged. E.g. `EX_glc__D_e`.
 
-1. Demand and sink reactions. These have a single metabolite, and their BIGG2 IDs must begin with `DM_` or `sink_` followed by the abbreviation of the metabolite that is demanded. E.g. `DM_ala__L_c` or `sink_mal_c`.
+1. Demand and sink reactions. These have a single metabolite, and their BIGG IDs must begin with `DM_` or `SK_` followed by the abbreviation of the metabolite that is consumed or produced. E.g. `DM_ala__L_c` or `SK_mal_c`.
 
 1. Biomass reactions. These have many metabolites, but all stoichiometric coefficients are negative, and their BIGG2 IDs must match `/.*biomass.*/i`.
 
@@ -86,10 +86,10 @@ The only reactions that are not required to be mass balanced are _boundary react
 
 - It is difficult to provide a precise definition of what makes a unique BiGG metabolite. For instance, there is no distinction in BiGG between metabolites based on their protonation state. However, metabolites with different R-groups are generally separate metabolites.
 
-- Reactions are defined by their reaction stoichiometry. Thus, reactions in different models but with the same stoichiometry will always have the same BIGG 2 abbreviation.
+- Reactions are defined by their reaction stoichiometry. Thus, reactions in different models but with the same stoichiometry will always have the same BiGG 2 abbreviation.
 
 - Similar reactions should have similar IDs. For example, glutamate dehydrogenase using NADPH vs. glutamate dehydrogenase using NADH only differs by one letter: GLUDy vs. GLUDx.
 
 ### Old and new IDs
 
-Models that already have BIGG IDs can be re-annotated with BIGG2 IDs. This way, old reactions with BIGG IDs that do not match the new BIGG 2 specification can maintain backward compatibility with old BIGG IDs.
+When an existing model is modified to follow these guidelines, the original identifiers should be saved somewhere so that new analyses can be compared to old analyses that used the previous IDs.
