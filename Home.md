@@ -1,3 +1,3 @@
 Welcome to the BIGG2 wiki!
 
-- [[BIGG2 ID Specification and Guidelines]]
+- [[BIGG Models ID Specification and Guidelines]]
