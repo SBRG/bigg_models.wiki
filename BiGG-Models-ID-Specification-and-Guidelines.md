@@ -90,7 +90,7 @@ The only reactions that are not required to be mass balanced are _boundary react
 
 - Similar reactions should have similar IDs. For example, glutamate dehydrogenase using NADPH vs. glutamate dehydrogenase using NADH only differs by one letter: GLUDy vs. GLUDx.
 
-- If a reaction, metabolite or gene must appear twice in a model for historical reasons (e.g. updating an existing model to use BiGG IDs), then append `_copy#` after the BiGG ID where `#` is an integer incrementing from 1. For example, if ACALD appears twice in a model, then name the reactions ACALD_copy1 and ACALD_copy2.
+- If a reaction, metabolite, or gene must appear twice in a model for historical reasons (e.g. updating an existing model to use BiGG IDs), then append `_copy#` after the BiGG ID, where `#` is an integer incrementing from 1. For example, if ACALD appears twice in a model, then name the final reactions ACALD_copy1 and ACALD_copy2.
 
 ### Old and new IDs
 
