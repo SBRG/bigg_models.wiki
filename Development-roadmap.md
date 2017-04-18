@@ -4,3 +4,6 @@ Lots of ideas are in the [issue tracker](https://github.com/SBRG/bigg_models/iss
 - Web tool for checking models against BiGG and RefSeq
 
 # Wishlist [Add to me!]
+- Annotate genes with their respective DNA or AA sequence
+- Unification of Formula and Charge annotations for universal metabolites
+- Annotate reactions with pre-calculated Gibbs free energy changes 
